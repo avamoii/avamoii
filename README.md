@@ -4,7 +4,7 @@
 ---
 
 ## Contact Information
-* **Email:** avamostanbet84@gmail.com
+* **Email:** mostanbetava@gmail.com
 * **LinkedIn:** linkedin.com/in/ava-mostanbat
 
 ---
